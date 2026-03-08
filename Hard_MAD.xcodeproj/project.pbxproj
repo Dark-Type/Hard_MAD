@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		A50FEEDF2F5DE2EB005789B2 /* meme.md in Resources */ = {isa = PBXBuildFile; fileRef = A50FEEDE2F5DE2E5005789B2 /* meme.md */; };
 		A54B52B32DDF3D0900F4FF8E /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = A54B52B22DDF3D0900F4FF8E /* SnapKit */; };
 /* End PBXBuildFile section */
 
@@ -28,6 +29,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A50FEEDE2F5DE2E5005789B2 /* meme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = meme.md; sourceTree = "<group>"; };
 		A52B67402D70363100EBCC94 /* Hard_MAD.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hard_MAD.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A52B67562D70363300EBCC94 /* Hard_MADTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Hard_MADTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A52B67602D70363300EBCC94 /* Hard_MADUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Hard_MADUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -50,16 +52,6 @@
 				A52B67682D70363300EBCC94 /* Exceptions for "Hard_MAD" folder in "Hard_MAD" target */,
 			);
 			path = Hard_MAD;
-			sourceTree = "<group>";
-		};
-		A52B67592D70363300EBCC94 /* Hard_MADTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Hard_MADTests;
-			sourceTree = "<group>";
-		};
-		A52B67632D70363300EBCC94 /* Hard_MADUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Hard_MADUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -93,9 +85,8 @@
 		A52B67372D70363100EBCC94 = {
 			isa = PBXGroup;
 			children = (
+				A50FEEDE2F5DE2E5005789B2 /* meme.md */,
 				A52B67422D70363100EBCC94 /* Hard_MAD */,
-				A52B67592D70363300EBCC94 /* Hard_MADTests */,
-				A52B67632D70363300EBCC94 /* Hard_MADUITests */,
 				A52B67412D70363100EBCC94 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -149,9 +140,6 @@
 			dependencies = (
 				A52B67582D70363300EBCC94 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				A52B67592D70363300EBCC94 /* Hard_MADTests */,
-			);
 			name = Hard_MADTests;
 			packageProductDependencies = (
 			);
@@ -171,9 +159,6 @@
 			);
 			dependencies = (
 				A52B67622D70363300EBCC94 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				A52B67632D70363300EBCC94 /* Hard_MADUITests */,
 			);
 			name = Hard_MADUITests;
 			packageProductDependencies = (
@@ -235,6 +220,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A50FEEDF2F5DE2EB005789B2 /* meme.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
